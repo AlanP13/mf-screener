@@ -1096,7 +1096,6 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 151433,Axis Crisil IBX 50:50 Gilt Plus SDL September 2027 Index Fund,Index - Debt,31.91,32.51,35.15,34.31,34.93,35.46,35.65,36.15
 151439,Nippon India Nifty G-Sec Oct 2028 Maturity Index Fund,Index - Equity,118.08,119.09,136.89,142.1,135.9,129.99,125.93,127.05
 151445,BANK OF INDIA MULTI CAP FUND,Multi Cap,739.8,743.29,826.98,906.76,972.31,991.86,1091.23,1291.72
-151455,HDFC Nifty SDL Oct 2026 Index Fund,Index - Equity,192.21,196.47,199.52,200.04,193.4,185.22,182.84,178.92
 151457,HDFC MNC Fund,Sectoral/Thematic,638.23,568.73,574.59,596.53,588.05,537.16,525.29,552.24
 151472,NAVI ELSS TAX SAVER NIFTY50 INDEX FUND,ELSS,72.63,79.8,93.09,100.72,109.48,110.28,149.69,154.62
 151476,SBI Dividend Yield Fund,Dividend Yield,9501.57,8908.77,9003.77,9114.86,9193.07,8752.26,8390.84,8487.52
@@ -1595,7 +1594,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 154113,Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds,FoF Domestic,,,,,,22.23,35.66,41.33
 154115,Samco Mid Cap Fund,Mid Cap,,,,,,39.12,74.72,78.55
 154120,Mahindra Manulife Innovation Opportunities Fund,Sectoral/Thematic,,,,,,107.25,187.6,244.08
-154127,Sundaram Income Plus Arbitrage Active FoF,FoF Domestic,,,,,,71.13,66.75,66.66
+154127,Sundaram Income Plus Arbitrage Active FoF,FoF Domestic,,,,,,71.03,66.63,66.53
 154130,Bandhan Gold ETF FOF,FoF Domestic,,,,,,90.4,147.97,158.77
 154133,The Wealth Company Gold ETF FOF,FoF Domestic,,,,,,8.93,13.97,15.76
 154135,Bandhan Silver ETF FOF,FoF Domestic,,,,,,105.57,155.41,154.68
@@ -1734,13 +1733,17 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 154772,Aditya Birla Sun Life BSE Total Market Index Fund,Index - Equity,,,,,,,,
 154777,Mirae Asset Life Cycle Fund 2056,Life Cycle Fund with Maturity of 30 Years,,,,,,,,
 154780,Carnelian Liquid Fund,Liquid,,,,,,,,
+154785,Carnelian Small Cap Fund,Small Cap,,,,,,,,
 154792,HDFC Nifty LargeMidcap250 Plus 8-13 yr G-sec 70:30 Index Fund,Index - Equity,,,,,,,,
 154794,Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70:30 Index Fund,Index - Equity,,,,,,,,
+154796,Samco Equity Savings Fund,Equity Savings,,,,,,,,
 154799,Kotak Nifty 500 Index Fund,Index - Equity,,,,,,,,
 154803,JioBlackRock Income Plus Arbitrage Omni FOF,FoF Domestic,,,,,,,,
 154810,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,Sectoral/Thematic,,,,,,,,
 154816,quant Nifty 50 Index Fund,Index - Equity,,,,,,,,
 154819,quant Nifty Midcap 150 Index Fund,Index - Equity,,,,,,,,
 154823,quant Nifty 100 Index Fund,Index - Equity,,,,,,,,
+154839,Axis Nifty EV & New Age Automotive Index Fund,Index - Equity,,,,,,,,
 154840,Choice Large & Mid Cap Fund,Large & Mid Cap,,,,,,,,
 154867,UTI Financial Services Debt Fund,Sectoral/Thematic,,,,,,,,
+154883,quant Silver ETF FOF,FoF Domestic,,,,,,,,
