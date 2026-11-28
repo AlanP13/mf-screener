@@ -1,13 +1,13 @@
 {
-  "run_id": "20261121T134748Z",
-  "run_utc": "2026-11-21T13:47:48+00:00",
-  "asof_ist": "2026-11-21",
-  "latest_nav_date": "2026-11-22",
-  "universe_rows": 14481,
-  "funds": 1752,
-  "history_ok": 1752,
+  "run_id": "20261128T135750Z",
+  "run_utc": "2026-11-28T13:57:50+00:00",
+  "asof_ist": "2026-11-28",
+  "latest_nav_date": "2026-11-29",
+  "universe_rows": 14486,
+  "funds": 1751,
+  "history_ok": 1751,
   "history_failed": 0,
-  "kuvera_ok": 1342,
+  "kuvera_ok": 0,
   "aaum_quarters": [
     "Jul-Sep 2026: 8583 scheme rows",
     "Apr-Jun 2026: 8545 scheme rows",
@@ -53,7 +53,7 @@
   ],
   "ter_month": "09-2026, 10-2026, 11-2026",
   "flags": {
-    "history lags NAVAll": 80,
+    "history lags NAVAll": 78,
     "NAV history rebased (face value change)": 58,
     "no AUM": 29
   }
