@@ -1030,7 +1030,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 150846,HDFC Nifty G-Sec July 2031 Index Fund,Index - Equity,664.24,683.75,714.31,702.66,675.69,661.39,635.12,635.98
 150848,Edelweiss CRISIL IBX 50:50 Gilt Plus SDL Sep 2028 Index Fund,Index - Equity,169.43,154.7,150.61,150.79,144.57,138.87,134.09,126.54
 150855,Union Multicap Fund,Multi Cap,1091.56,1025.95,1090.69,1186.69,1323.01,1282.69,1340.1,1503.34
-150863,Baroda BNP Paribas Multi Asset Fund,Multi Asset Allocation,1193.6,1128.88,1165.04,1203.29,1271.59,1362.86,1408.54,1464.02
+150863,Baroda BNP Paribas Multi Asset Allocation Fund,Multi Asset Allocation,1193.6,1128.88,1165.04,1203.29,1271.59,1362.86,1408.54,1464.02
 150869,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND,Index - Equity,114.19,114.36,107.83,102.52,102.9,97.52,91.56,89.82
 150873,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - APRIL 2032 INDEX FUND,Index - Equity,544.05,528.85,549.55,544.07,430.46,427.47,413.33,391.93
 150890,BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - SEPTEMBER 2027 INDEX FUND,Index - Equity,152.66,151.74,152.4,152.17,150.73,150.47,146.78,143.55
@@ -1750,4 +1750,12 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 154867,UTI Financial Services Debt Fund,Sectoral/Thematic,,,,,,,,
 154873,Invesco India Silver ETF Fund of Fund,FoF Domestic,,,,,,,,
 154883,quant Silver ETF FOF,FoF Domestic,,,,,,,,
+154895,Invesco India Nifty Metal Index Fund,Index - Equity,,,,,,,,
+154909,SBI BSE India Defence ETF FOF,FoF Domestic,,,,,,,,
+154915,Kotak Nifty Pharma Index Fund,Index - Equity,,,,,,,,
 154920,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Index - Debt,,,,,,,,
+154925,Invesco India Financial Services Debt Fund,Sectoral/Thematic,,,,,,,,
+154936,quant Nifty Next 50 Index Fund,Index - Equity,,,,,,,,
+154946,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Index - Debt,,,,,,,,
+154960,Canara Robeco Arbitrage Fund,Arbitrage,,,,,,,,
+154997,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,Index - Debt,,,,,,,,
