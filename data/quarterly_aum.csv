@@ -641,7 +641,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 144548,Tata Flexi Cap Fund,Flexi Cap,2986.92,2849.48,3181.99,3437.57,3628.87,3614.55,3609.76,3656.38
 144644,DSP Corporate Bond Fund,Corporate Bond,2540.58,2669.7,2657.84,2731.83,2801.86,3298.54,3035.65,2840.41
 144759,Axis Ultra Short Term Fund,Ultra Short Duration,6022.43,5665.59,6076.33,6670.91,6504.87,5667.75,5611.86,5786.73
-144838,Sundaram Services Fund,Sectoral/Thematic,3920.59,3731.88,4074.71,4414.13,4697.03,4605.31,4686.19,5169.92
+144838,Sundaram Services Fund,Sectoral/Thematic,3847.87,3664.11,4001.56,4337.13,4619.58,4536.18,4621.07,5100.88
 144902,Shriram Flexi Cap Fund,Flexi Cap,140.29,130.97,134.08,136.71,136.79,129.8,129.2,131.19
 145040,HDFC Ultra Short Term Fund,Ultra Short Duration,14724.47,14370.6,16047.22,17856.13,17886.29,17369.61,16766.09,17066.86
 145042,Sundaram Money Market Fund,Money Market,456.63,715.56,1278.5,2045.05,2047.88,2092.68,1772.23,1546.65
@@ -692,7 +692,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 146938,Aditya Birla Sun Life Retirement Fund-The 50s Plan,Retirement,26.11,25.46,26.03,26.4,26.6,26.34,26.56,27.15
 146941,Aditya Birla Sun Life Retirement Fund-The 50s Plus-Debt Plan,Retirement,15.62,16.72,17.55,17.41,16.84,16.04,14.08,13.84
 146950,ICICI Prudential Bharat Consumption Fund,Sectoral/Thematic,3140.86,3035.92,3127.05,3228.29,3246.45,3051.36,3054.02,3212.41
-146959,Sundaram Overnight Fund,Overnight,764.25,817.9,814.63,746.13,642.84,1023.9,1180.09,1742.07
+146959,Sundaram Overnight Fund,Overnight,764.18,817.83,814.6,746.11,642.81,1023.65,1179.95,1741.98
 146977,Tata Overnight Fund,Overnight,4926.66,3882.02,4056.2,4400.73,5446.67,5998.46,5353.79,5764.53
 146997,Union Overnight Fund,Overnight,343.86,271.16,373.13,518.66,515.81,678.18,845.33,760.09
 147153,ITI Liquid Fund,Liquid,72.16,61.2,60.56,69.67,59.42,55.16,51.67,51.67
@@ -774,7 +774,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 148486,Axis Global Equity Alpha Fund of Fund,FoF Overseas,829.05,855.77,867.58,1034.07,1266.68,1769.6,2292.25,2470.62
 148489,SBI Children's Fund - Investment Plan,Children's,2952.4,3131.06,3503.99,4159.42,4861.75,5230.68,6212.05,7530.5
 148502,Mirae Asset Diversified Equity Allocator Passive FOF,FoF Domestic,865.41,837.81,912.41,925.46,951.67,971.19,981.97,969.36
-148504,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund),Large Cap,3483.66,3269.86,3364.53,3371.66,3363.85,3214.76,3047.58,3033.45
+148504,Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund),Large Cap,3309.51,3107.54,3205.27,3216.05,3213.74,3201.82,3035.13,3020.75
 148517,ICICI Prudential ESG Exclusionary Strategy Fund,Sectoral/Thematic,1554.94,1436.66,1490.96,1507.86,1511.27,1400.83,1335.08,1344.09
 148518,Nippon India Nifty Smallcap 250 Index Fund,Index - Equity,1930.48,1884.39,2160.53,2522.81,2655.07,2653.66,3049.78,3463.17
 148530,Mirae Asset Ultra Short-Term Fund,Ultra Short Duration,1558.57,1743.78,1717.68,1707.86,2070.72,1866.99,1666.29,2014.93
@@ -813,7 +813,6 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 148727,Mahindra Manulife Short Term Fund,Short Duration,68.64,70.09,84.52,79.43,80.92,90.75,84.21,81.77
 148732,ITI Mid Cap Fund,Mid Cap,1133.79,1071.45,1156.16,1233.37,1290.69,1291.17,1369.7,1493.71
 148743,Kotak Nifty Next 50 Index Fund,Index - Equity,366.62,457.31,621.04,719.64,822.0,904.63,1106.21,1267.14
-148749,Motilal Oswal Asset Allocation Fund of Fund- Conservative,FoF Domestic,43.42,43.82,46.18,58.09,71.87,80.53,74.41,75.61
 148753,Invesco India ESG Integration Strategy Fund,Sectoral/Thematic,522.53,468.06,469.96,465.76,449.27,402.26,376.55,387.26
 148757,Mirae Asset Corporate Bond Fund,Corporate Bond,42.48,41.47,43.4,44.26,45.61,47.84,45.55,44.35
 148762,SBI US Specific Equity Active FoF,FoF Overseas,961.75,965.93,915.03,1055.81,1077.74,1131.89,1220.97,1213.72
@@ -984,7 +983,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 150538,ICICI PRUDENTIAL PSU EQUITY FUND,Sectoral/Thematic,2322.58,1983.29,2030.95,1954.32,1927.46,1925.6,1922.27,1854.6
 150542,JM Short Term Fund,Short Duration,124.99,116.94,120.06,101.63,86.69,83.94,81.7,80.67
 150552,Union Retirement Fund,Retirement,153.72,150.21,164.13,177.37,187.6,190.16,197.16,211.76
-150568,Sundaram Flexicap Fund,Flexi Cap,2127.83,1948.0,2021.12,2094.48,2124.34,2027.68,1976.4,1963.65
+150568,Sundaram Flexicap Fund,Flexi Cap,2112.35,1933.69,2006.31,2079.18,2108.72,2027.68,1976.4,1963.65
 150579,Edelweiss Gold and Silver ETF FOF,FoF Domestic,175.35,249.15,338.59,550.45,1332.66,2744.69,3033.7,3144.1
 150583,WhiteOak Capital Mid Cap Fund,Mid Cap,2641.98,2657.14,3047.62,3591.84,4179.35,4543.56,5513.59,7096.01
 150589,WhiteOak Capital ELSS Tax Saver Fund,ELSS,303.15,314.53,370.21,411.05,441.03,434.83,453.0,494.27
@@ -1213,7 +1212,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 152290,Tata Gold ETF Fund of Fund,FoF Domestic,117.08,173.9,240.92,348.75,667.89,1206.43,1391.75,1482.87
 152297,Tata Silver ETF Fund of Fund,FoF Domestic,70.08,85.1,110.33,205.91,517.37,1096.27,1099.28,1068.48
 152307,DSP Multi Cap Fund,Multi Cap,1812.01,1882.38,2161.61,2471.67,2636.66,2585.84,2765.0,2973.57
-152311,Sundaram Multi Asset Allocation Fund,Multi Asset Allocation,2432.98,2435.56,2599.88,2707.6,2975.37,3226.82,3270.44,3337.7
+152311,Sundaram Multi Asset Allocation Fund,Multi Asset Allocation,2413.95,2416.8,2580.43,2687.48,2954.33,3203.94,3246.69,3313.46
 152322,WhiteOak Capital Banking & Financial Services Fund,Sectoral/Thematic,291.33,320.21,403.35,469.81,532.14,566.79,595.39,651.15
 152326,BANDHAN MULTI ASSET ALLOCATION FUND,Multi Asset Allocation,1792.5,1805.96,1899.55,2127.25,2475.93,2956.21,3305.55,3670.33
 152331,Baroda BNP Paribas Nifty 50 Index Fund,Index - Equity,60.34,63.55,65.16,62.97,62.94,61.59,56.09,53.95
@@ -1274,7 +1273,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 152660,Aditya Birla Sun Life Crisil IBX Gilt June 2027 Index Fund,Index - Equity,14.8,51.38,50.31,11.62,11.89,12.24,12.45,12.81
 152664,Kotak NIFTY 100 Low Volatility 30 Index Fund,Index - Equity,75.48,100.08,104.7,116.93,133.75,134.62,122.5,112.09
 152671,Mahindra Manulife Manufacturing Fund,Sectoral/Thematic,891.71,812.71,840.25,834.65,776.14,685.21,668.16,672.46
-152678,Sundaram Business Cycle Fund,Sectoral/Thematic,1531.96,1555.25,1711.84,1811.24,1818.07,1633.14,1576.54,1709.48
+152678,Sundaram Business Cycle Fund,Sectoral/Thematic,1524.8,1548.12,1704.26,1803.64,1810.89,1626.93,1570.37,1702.86
 152682,Helios Financial Services Fund,Sectoral/Thematic,131.98,144.35,168.64,189.21,208.7,203.21,191.16,204.89
 152686,Aditya Birla Sun Life Quant Fund,Sectoral/Thematic,2629.84,2367.29,2453.79,2432.1,2338.72,2109.85,2032.53,2000.25
 152690,Canara Robeco Balanced Advantage Fund,Balanced Advantage,1485.07,1423.9,1469.2,1450.62,1375.26,1242.15,1147.87,1088.05
@@ -1503,7 +1502,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 153652,Union Ultra Short to Short Term Fund,Low Duration,,,,643.73,887.09,1055.25,572.22,350.75
 153659,KOTAK NIFTY 200 QUALITY 30 INDEX FUND,Index - Equity,,,,9.81,13.73,14.47,16.11,17.26
 153663,SBI Nifty200 Momentum 30 Index Fund,Index - Equity,,,,94.36,111.47,108.76,121.66,117.14
-153667,Sundaram Multi-Factor Fund,Sectoral/Thematic,,,,670.45,972.58,983.97,941.24,873.98
+153667,Sundaram Multi-Factor Fund,Sectoral/Thematic,,,,667.03,967.91,979.23,936.35,869.23
 153675,MahindraManulife Banking & Financial Services Fund,Sectoral/Thematic,,,,247.71,354.33,402.41,428.7,463.3
 153676,ICICI Prudential Nifty Private Bank Index Fund,Index - Equity,,,,6.54,12.75,20.12,28.61,49.48
 153683,Kotak Nifty AAA Bond Financial Services Mar 2028 Index Fund,Index - Equity,,,,359.47,353.96,265.27,222.48,244.06
@@ -1738,6 +1737,7 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 154796,Samco Equity Savings Fund,Equity Savings,,,,,,,,
 154799,Kotak Nifty 500 Index Fund,Index - Equity,,,,,,,,
 154803,JioBlackRock Income Plus Arbitrage Omni FOF,FoF Domestic,,,,,,,,
+154806,Bajaj Finserv Business Cycle Fund,Sectoral/Thematic,,,,,,,,
 154810,Aditya Birla Sun Life Financial Services Sectoral Debt Fund,Sectoral/Thematic,,,,,,,,
 154816,quant Nifty 50 Index Fund,Index - Equity,,,,,,,,
 154819,quant Nifty Midcap 150 Index Fund,Index - Equity,,,,,,,,
@@ -1751,11 +1751,16 @@ code,name,category,Oct-Dec 2024,Jan-Mar 2025,Apr-Jun 2025,Jul-Sep 2025,Oct-Dec 2
 154873,Invesco India Silver ETF Fund of Fund,FoF Domestic,,,,,,,,
 154883,quant Silver ETF FOF,FoF Domestic,,,,,,,,
 154895,Invesco India Nifty Metal Index Fund,Index - Equity,,,,,,,,
+154906,Baroda BNP Paribas Balanced Hybrid Fund,Balanced Hybrid,,,,,,,,
 154909,SBI BSE India Defence ETF FOF,FoF Domestic,,,,,,,,
 154915,Kotak Nifty Pharma Index Fund,Index - Equity,,,,,,,,
+154918,Bandhan Nifty Commodities Index Fund,Index - Equity,,,,,,,,
 154920,Nippon India CRISIL-IBX SDL- June 2037 Index Fund,Index - Debt,,,,,,,,
 154925,Invesco India Financial Services Debt Fund,Sectoral/Thematic,,,,,,,,
 154936,quant Nifty Next 50 Index Fund,Index - Equity,,,,,,,,
 154946,DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund,Index - Debt,,,,,,,,
 154960,Canara Robeco Arbitrage Fund,Arbitrage,,,,,,,,
+154963,JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund,Index - Debt,,,,,,,,
+154965,JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund,Index - Debt,,,,,,,,
+154970,quant Diversified Equity All Cap Active FOF,FoF Domestic,,,,,,,,
 154997,Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund,Index - Debt,,,,,,,,
